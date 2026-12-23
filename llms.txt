@@ -1,0 +1,13 @@
+# InExo AI
+
+> InExo AI develops, tests, and trains AI models within Reasoning Machines Labs.
+
+## Research
+
+- [Project Iris](https://github.com/inexoai/project-iris): An experiment in encoding AI agent activity as images and carrying context through spatial layout.
+
+## Organization
+
+- [InExo AI](https://inexoai.github.io/)
+- [InExoAI on GitHub](https://github.com/inexoai)
+- [Reasoning Machines Labs](https://reasoningmachines.co/)
