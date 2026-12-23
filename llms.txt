@@ -8,6 +8,6 @@
 
 ## Organization
 
-- [InExo AI](https://inexoai.github.io/)
+- [InExo AI](https://inexo.ai/)
 - [InExoAI on GitHub](https://github.com/inexoai)
 - [Reasoning Machines Labs](https://reasoningmachines.co/)
